@@ -20,3 +20,15 @@ def sqrt(x):
         guess = (guess + x / guess) / 2
 
     return guess
+
+def area_of_circle(r):
+    """
+    Function name: area_of_circle
+    Purpose: Calculate the area of a circle.
+    Parameters: r - the radius of the circle.
+    Return value: The area of the circle.
+    """
+    if r < 0:
+        raise ValueError("Radius cannot be negative")
+
+    return 3.14159 * r * r
