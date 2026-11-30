@@ -32,3 +32,32 @@ def area_of_circle(r):
         raise ValueError("Radius cannot be negative")
 
     return 3.14159 * r * r
+
+
+
+# Name: Sean Plisner
+# GitHub: SeanPlisner
+# QCC ID: 24363905
+# Course: ET574 - Project II - Group 2
+
+def factorial(n):
+    """
+    Function: factorial
+    Purpose: Calculate the factorial of a number.
+    Parameters: n - a non-negative integer.
+    Returns: The factorial of n.
+    """
+
+    if not isinstance(n, int) or isinstance(n, bool):
+        raise TypeError("Input must be an integer")
+
+    if n < 0:
+        raise ValueError("Input cannot be negative")
+
+    result = 1
+
+    for number in range(1, n + 1):
+        result = result * number
+
+    return result
+
