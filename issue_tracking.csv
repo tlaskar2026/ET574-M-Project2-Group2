@@ -1,11 +1,10 @@
-Issue ID,Description,Assigned To,Status,Resolution
-1,Create project files,Taufiq,Completed,Created my_math.py and test_math.py
-2,Implement square root function,Taufiq,Completed,Implemented and tested sqrt(x)
-3,Implement circle area function,Taufiq,Completed,Implemented and tested area_of_circle(r)
-4,Create automated unit tests,Taufiq,Completed,All 4 automated tests passed
-5,Update project documentation,Taufiq,Completed,Updated README.md with group information
-6,Implement factorial function,Sean,Completed,Implemented and tested factorial(n)
-7,Implement rectangle area function,Sean,Pending,Implemented and tested area_of_rectangle(length, width)
-8,Implement distance function,Mahfuz,Pending,Waiting for implementation (Did not participate in project)
-9,Implement sphere volume function,Mahfuz,Pending,Waiting for implementation (Did not participate in project)
-10,Complete group integration and final testing,All group members,Pending,Final Testing Completed
+
+Task,Assigned To,Status
+Implement sqrt(x),Taufiq,Completed
+Implement area_of_circle(r),Taufiq,Completed
+Implement factorial(n),Sean,Completed
+Implement area_of_rectangle(length, width),Sean,Completed
+Test all four functions,Taufiq and Sean,Completed
+Update README.md,Taufiq and Sean,Completed
+Final project review,Taufiq and Sean,In Progress
+
