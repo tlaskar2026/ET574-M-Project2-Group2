@@ -85,7 +85,7 @@ def area_of_rectangle(length, width):
     if length < 0 or width < 0:
         raise ValueError("Dimensions cannot be negative")
 
-    area = length * width
+    area = length * width 
 
     return area
 
