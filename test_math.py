@@ -25,3 +25,57 @@ class TestMyMath(unittest.TestCase):
     def test_area_of_circle_negative(self):
         with self.assertRaises(ValueError):
             area_of_circle(-5)
+
+
+
+# Name: Sean Plisner
+# GitHub: SeanPlisner
+# QCC ID: 24363905
+# Course: ET574 - Project II - Group 2
+
+import unittest
+from my_math import factorial, area_of_rectangle
+
+
+class TestFactorial(unittest.TestCase):
+
+    def test_factorial_normal(self):
+        self.assertEqual(factorial(5), 120)
+
+    def test_factorial_zero(self):
+        self.assertEqual(factorial(0), 1)
+
+    def test_factorial_one(self):
+        self.assertEqual(factorial(1), 1)
+
+    def test_factorial_negative(self):
+        with self.assertRaises(ValueError):
+            factorial(-5)
+
+    def test_factorial_invalid(self):
+        with self.assertRaises(TypeError):
+            factorial(2.5)
+
+
+class TestAreaOfRectangle(unittest.TestCase):
+
+    def test_rectangle_normal(self):
+        self.assertEqual(area_of_rectangle(10, 5), 50)
+
+    def test_rectangle_zero(self):
+        self.assertEqual(area_of_rectangle(0, 5), 0)
+
+    def test_rectangle_decimal(self):
+        self.assertEqual(area_of_rectangle(2.5, 4), 10.0)
+
+    def test_rectangle_negative(self):
+        with self.assertRaises(ValueError):
+            area_of_rectangle(-5, 4)
+
+    def test_rectangle_invalid(self):
+        with self.assertRaises(TypeError):
+            area_of_rectangle("five", 4)
+
+
+if __name__ == "__main__":
+    unittest.main()
