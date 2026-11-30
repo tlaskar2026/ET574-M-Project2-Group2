@@ -61,3 +61,32 @@ def factorial(n):
 
     return result
 
+
+# Name: Sean Plisner
+# GitHub: SeanPlisner
+# QCC ID: 24363905
+# Course: ET574 - Project II - Group 2
+
+def area_of_rectangle(length, width):
+    """
+    Function: area_of_rectangle
+    Purpose: Calculate the area of a rectangle.
+    Parameters: length - length of rectangle.
+                width - width of rectangle.
+    Returns: The area of the rectangle.
+    """
+
+    if not isinstance(length, (int, float)) or isinstance(length, bool):
+        raise TypeError("Length must be a number")
+
+    if not isinstance(width, (int, float)) or isinstance(width, bool):
+        raise TypeError("Width must be a number")
+
+    if length < 0 or width < 0:
+        raise ValueError("Dimensions cannot be negative")
+
+    area = length * width
+
+    return area
+
+
