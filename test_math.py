@@ -77,5 +77,62 @@ class TestAreaOfRectangle(unittest.TestCase):
             area_of_rectangle("five", 4)
 
 
+# Cross-testing by Taufiq Laskar
+# Testing Sean Plisner's functions
+
+class TestSeansFunctionsByTaufiq(unittest.TestCase):
+
+    def test_factorial_cross_testing(self):
+        # Typical input
+        self.assertEqual(factorial(4), 24)
+
+        # Edge case
+        self.assertEqual(factorial(0), 1)
+
+        # Invalid input
+        with self.assertRaises(ValueError):
+            factorial(-3)
+
+    def test_rectangle_cross_testing(self):
+        # Typical input
+        self.assertEqual(area_of_rectangle(6, 4), 24)
+
+        # Edge case
+        self.assertEqual(area_of_rectangle(0, 5), 0)
+
+        # Invalid input
+        with self.assertRaises(ValueError):
+            area_of_rectangle(-2, 4)
+
+
+# Cross-testing by Sean Plisner
+# Testing Taufiq Laskar's functions
+
+class TestTaufiqFunctionsBySean(unittest.TestCase):
+
+    def test_sqrt_cross_testing(self):
+        # Typical input
+        self.assertEqual(sqrt(36), 6.0)
+
+        # Edge case
+        self.assertEqual(sqrt(0), 0)
+
+        # Invalid input
+        with self.assertRaises(ValueError):
+            sqrt(-4)
+
+    def test_circle_cross_testing(self):
+        # Typical input
+        self.assertAlmostEqual(area_of_circle(3), 28.27431)
+
+        # Edge case
+        self.assertEqual(area_of_circle(0), 0.0)
+
+        # Invalid input
+        with self.assertRaises(ValueError):
+            area_of_circle(-3)
+
+
+
 if __name__ == "__main__":
     unittest.main()
